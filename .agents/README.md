@@ -4,7 +4,8 @@ This directory stores portable workflows for Codex-style or other generic
 coding agents.
 
 Claude Code specific sub-agent definitions live in `.claude/agents/`. If a
-workflow is useful across tools, mirror it here and keep the root `AGENTS.md`
+workflow is useful across tools, keep it here, symlink skills into
+`.claude/skills/` so Claude Code finds them, and keep the root `AGENTS.md`
 as the entry point.
 
 ## Current Workflows

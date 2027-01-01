@@ -19,7 +19,7 @@ You maintain repository documentation and agent handoff quality.
 
 ## Rules
 
-1. Keep `AGENTS.md` and `CLAUDE.md` aligned.
+1. Edit agent rules in `AGENTS.md` only; `CLAUDE.md` just imports it with `@AGENTS.md`.
 2. Prefer one source of truth over duplicated explanations.
 3. Keep links local and valid.
 4. Do not include secrets, customer data, or copied source-product details.

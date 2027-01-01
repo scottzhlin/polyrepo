@@ -45,5 +45,5 @@ Frontend or app work:
 2. Record durable decisions as ADRs in [decisions/](decisions/).
 3. Put development process docs in [development/](development/).
 4. Put bug records in [bugs/](bugs/).
-5. Keep agent rules in [../AGENTS.md](../AGENTS.md) and [../CLAUDE.md](../CLAUDE.md) aligned.
+5. Keep agent rules in [../AGENTS.md](../AGENTS.md) only; `CLAUDE.md` imports it.
 6. Do not write secrets, customer data, or copied product-specific information into docs.
