@@ -43,8 +43,7 @@ Keep what you need and remove the rest. If you introduce another language, add:
 
 Update:
 
-- [../AGENTS.md](../AGENTS.md) for Codex-style agents.
-- [../CLAUDE.md](../CLAUDE.md) for Claude Code.
+- [../AGENTS.md](../AGENTS.md) for all agents (`CLAUDE.md` imports it).
 - `.claude/agents/*.md` for reusable roles.
 - `.agents/README.md` for portable workflows.
 

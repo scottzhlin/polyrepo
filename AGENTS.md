@@ -1,6 +1,6 @@
 # Polyrepo - Agent Rules
 
-Purpose: this file is the primary entry point for Codex-style coding agents. `CLAUDE.md` mirrors the same rules for Claude Code. Keep both files aligned.
+Purpose: this file is the single source of agent rules for every coding agent; `CLAUDE.md` only imports it with `@AGENTS.md`. Edit rules here only.
 
 Last updated: 2026-05-26
 
@@ -86,6 +86,8 @@ If a command cannot run in the current environment, report the exact command and
 | `code-reviewer` | Read-only review | Before a PR or release |
 
 These roles are described for humans and agents. Claude Code compatible definitions live in `.claude/agents/`.
+
+Do not add local worktrees, agent memory, or session artifacts to Git.
 
 ## 6. Directory Boundaries
 

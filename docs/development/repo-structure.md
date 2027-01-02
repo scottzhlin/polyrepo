@@ -16,8 +16,8 @@ polyrepo/
 ├── infra/                # Infrastructure notes and IaC placeholder
 ├── .claude/agents/       # Claude Code sub-agent definitions
 ├── .agents/              # Portable agent workflows
-├── AGENTS.md             # Codex-style agent entry point
-├── CLAUDE.md             # Claude Code entry point
+├── AGENTS.md             # Agent rules (single source)
+├── CLAUDE.md             # Imports AGENTS.md
 └── Makefile              # Local command entry point
 ```
 

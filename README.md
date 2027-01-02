@@ -65,7 +65,7 @@ After cloning this repository for a real product, change these first:
 1. Rename the repository and root package in `package.json`, or use `pnpm create:repo`.
 2. Change the Go module path in `go.mod`.
 3. Replace the product placeholders in `docs/requirements/prd.md` and `docs/requirements/roadmap.md`.
-4. Update `AGENTS.md` and `CLAUDE.md` with product-specific source-of-truth documents and quality gates.
+4. Update `AGENTS.md` with product-specific source-of-truth documents and quality gates.
 5. Adjust `.github/workflows/ci.yml` to match the runtime versions you support.
 
 See [docs/template-guide.md](docs/template-guide.md) for the full adoption checklist.
@@ -125,8 +125,8 @@ See [docs/template-guide.md](docs/template-guide.md) for the full adoption check
 ├── .github/                      # CI and GitHub templates
 ├── .claude/agents/               # Claude Code sub-agent definitions
 ├── .agents/                      # Portable agent workflows
-├── AGENTS.md                     # Codex-style agent entry point
-└── CLAUDE.md                     # Claude Code entry point
+├── AGENTS.md                     # Agent rules (single source)
+└── CLAUDE.md                     # Imports AGENTS.md
 ```
 
 ## License
